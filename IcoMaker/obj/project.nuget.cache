@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "uG3C7jkYvVM=",
+  "success": true,
+  "projectFilePath": "D:\\Likhoni\\desktop-app\\IcoMaker\\IcoMaker.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.8\\microsoft.win32.systemevents.10.0.8.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\system.drawing.common\\10.0.8\\system.drawing.common.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

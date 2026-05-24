@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6KLO0EVhBa8=",
+  "success": true,
+  "projectFilePath": "D:\\Likhoni\\desktop-app\\src\\Lekhon.Fonts\\Lekhon.Fonts.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.8\\microsoft.win32.systemevents.10.0.8.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\system.drawing.common\\10.0.8\\system.drawing.common.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ChI3QVK+wck=",
+  "success": true,
+  "projectFilePath": "D:\\Likhoni\\desktop-app\\src\\Lekhon.KeyboardHook\\Lekhon.KeyboardHook.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\serilog\\4.3.1\\serilog.4.3.1.nupkg.sha512"
+  ],
+  "logs": []
+}

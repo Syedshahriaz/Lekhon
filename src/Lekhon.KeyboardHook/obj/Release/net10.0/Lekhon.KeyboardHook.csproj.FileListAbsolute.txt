@@ -1,0 +1,12 @@
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\bin\Release\net10.0\Lekhon.KeyboardHook.deps.json
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\bin\Release\net10.0\Lekhon.KeyboardHook.dll
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\bin\Release\net10.0\Lekhon.KeyboardHook.pdb
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\Lekhon.KeyboardHook.csproj.AssemblyReference.cache
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\Lekhon.KeyboardHook.GeneratedMSBuildEditorConfig.editorconfig
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\Lekhon.KeyboardHook.AssemblyInfoInputs.cache
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\Lekhon.KeyboardHook.AssemblyInfo.cs
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\Lekhon.KeyboardHook.csproj.CoreCompileInputs.cache
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\Lekhon.KeyboardHook.dll
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\refint\Lekhon.KeyboardHook.dll
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\Lekhon.KeyboardHook.pdb
+D:\Likhoni\desktop-app\src\Lekhon.KeyboardHook\obj\Release\net10.0\ref\Lekhon.KeyboardHook.dll

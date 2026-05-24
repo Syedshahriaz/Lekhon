@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lekhon.Config/Lekhon.Config.csproj" />
+    <Project Path="src/Lekhon.Core/Lekhon.Core.csproj" />
+    <Project Path="src/Lekhon.Fonts/Lekhon.Fonts.csproj" />
+    <Project Path="src/Lekhon.KeyboardHook/Lekhon.KeyboardHook.csproj" />
+    <Project Path="src/Lekhon.Layouts/Lekhon.Layouts.csproj" />
+    <Project Path="src/Lekhon.UI/Lekhon.UI.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,12 @@
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\bin\Release\net10.0\Lekhon.Layouts.deps.json
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\bin\Release\net10.0\Lekhon.Layouts.dll
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\bin\Release\net10.0\Lekhon.Layouts.pdb
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\Lekhon.Layouts.csproj.AssemblyReference.cache
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\Lekhon.Layouts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\Lekhon.Layouts.AssemblyInfoInputs.cache
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\Lekhon.Layouts.AssemblyInfo.cs
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\Lekhon.Layouts.csproj.CoreCompileInputs.cache
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\Lekhon.Layouts.dll
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\refint\Lekhon.Layouts.dll
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\Lekhon.Layouts.pdb
+D:\Likhoni\desktop-app\src\Lekhon.Layouts\obj\Release\net10.0\ref\Lekhon.Layouts.dll
